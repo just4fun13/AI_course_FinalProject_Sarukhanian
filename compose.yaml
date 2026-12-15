@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: x5
+      POSTGRES_USER: x5_user
+      POSTGRES_PASSWORD: x5_local_demo
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - x5_pgdata:/var/lib/postgresql/data
+
+volumes:
+  x5_pgdata:
